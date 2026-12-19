@@ -1,0 +1,247 @@
+.secondary,
+.daily-content {
+  display: grid;
+  gap: 16px;
+}
+.sec-card {
+  padding: 22px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--card);
+  min-width: 0;
+}
+.sec-card h2,
+.daily-content h2 {
+  margin-bottom: 10px;
+}
+.sec-controls,
+.sec-actions,
+.seq-chips,
+.sec-head,
+.heat-key {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.sec-controls {
+  align-items: flex-end;
+}
+.sec-controls label {
+  flex: 1;
+  min-width: 110px;
+}
+.sec-controls label:first-child {
+  flex: 1.55;
+}
+.sec-actions,
+.seq-chips,
+.heat-key {
+  margin: 12px 0;
+}
+.sec-actions label {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+.sec-primary {
+  background: var(--mint);
+  color: var(--bg);
+}
+.sec-head {
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+.sec-head select {
+  width: auto;
+}
+.sec-head h2 {
+  margin: 0;
+}
+.seq-row,
+.routine-phases,
+.stat-metrics,
+.sec-pair {
+  display: grid;
+  gap: 14px;
+}
+.seq-row {
+  grid-template-columns: 1fr 1.4fr 1fr;
+  align-items: center;
+  text-align: center;
+  margin: 15px auto;
+  max-width: 740px;
+}
+.progression-list { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; padding-bottom: 18px; border-bottom: 1px solid var(--line); }
+.progression-item { padding: 8px 11px; border: 1px solid var(--line); border-radius: 2px; color: var(--soft); }
+.progression-item small { font-size: 11px; }
+.progression-item.current { color: var(--mint); background: var(--deep); border-color: var(--mint); font-weight: 700; }
+.seq-row strong,
+.stat-metrics strong {
+  display: block;
+  color: var(--text);
+  font: 500 32px var(--mono);
+  letter-spacing: -1.6px;
+}
+.seq-row .seq-current strong {
+  font:
+    500 clamp(54px, 6vw, 86px) Georgia,
+    serif;
+  color: var(--amber);
+  letter-spacing: -3px;
+}
+.seq-stage {
+  text-align: center;
+}
+.seq-stage .sec-actions,
+.beat-track {
+  justify-content: center;
+}
+.beat-track {
+  display: flex;
+  gap: 8px;
+  margin: 12px;
+}
+.beat-track i {
+  height: 9px;
+  width: 22px;
+  border-radius: 4px;
+  background: var(--line);
+}
+.beat-track i.on {
+  background: var(--mint);
+}
+.seq-chips span,
+.heat-key span {
+  padding: 6px 9px;
+  border-radius: 6px;
+  background: var(--field);
+  color: var(--soft);
+}
+.seq-chips .current,
+.routine-phases .current {
+  outline: 2px solid var(--mint);
+  color: var(--mint);
+}
+.routine-phases {
+  grid-template-columns: repeat(auto-fit, minmax(110px, 1fr));
+}
+.routine-phases label {
+  background: var(--field);
+  border-radius: 8px;
+  padding: 12px;
+}
+.routine-phases b {
+  display: block;
+  margin-top: 8px;
+  color: var(--text);
+}
+.stat-metrics {
+  grid-template-columns: repeat(4, 1fr);
+}
+.stat-metrics strong {
+  margin-top: 7px;
+}
+.sec-pair {
+  grid-template-columns: 1fr 1fr;
+}
+.heat-scroll,
+.trend-chart {
+  overflow-x: auto;
+}
+.heat-table {
+  width: 100%;
+  margin-top: 12px;
+  border-spacing: 3px;
+  white-space: nowrap;
+}
+.heat-table th {
+  color: var(--soft);
+  font-size: 13px;
+  font-weight: 500;
+}
+.heat-table th:first-child {
+  text-align: left;
+}
+.heat-cell {
+  width: 100%;
+  min-width: 34px;
+  min-height: 28px;
+  padding: 3px;
+}
+.heat-none {
+  background: var(--field);
+  border: 1px dashed var(--line);
+  color: var(--soft);
+}
+.heat-low,
+.heat-key .heat-low {
+  background: #65403c;
+  color: #ffdad5;
+}
+.heat-mid,
+.heat-key .heat-mid {
+  background: #6b592d;
+  color: #fff0bf;
+}
+.heat-high,
+.heat-key .heat-high {
+  background: #30654b;
+  color: #dcffea;
+}
+.mastery-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 8px 0;
+  border-bottom: 1px solid var(--line);
+  color: var(--soft);
+  font-size: 14px;
+}
+.mastery-row progress {
+  max-width: 50%;
+}
+.trend-chart {
+  display: flex;
+  gap: 14px;
+  min-height: 165px;
+}
+.trend-day {
+  text-align: center;
+  font: 12px var(--mono);
+  min-width: 44px;
+}
+.trend-day > div {
+  height: 110px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  margin: 5px auto;
+}
+.trend-day i {
+  display: block;
+  width: 25px;
+  border-radius: 4px;
+  background: var(--mint);
+}
+@media (max-width: 720px) {
+  .stat-metrics {
+    grid-template-columns: 1fr 1fr;
+  }
+  .sec-pair {
+    grid-template-columns: 1fr;
+  }
+  .sec-card {
+    padding: 15px;
+  }
+  .seq-row {
+    gap: 4px;
+  }
+  .seq-row strong {
+    font-size: 22px;
+  }
+  .sec-head {
+    align-items: flex-start;
+  }
+}
